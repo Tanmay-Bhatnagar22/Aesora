@@ -320,7 +320,7 @@ tar czf - sensitive_folder | ./aesora encrypt /dev/stdin sensitive_folder.tar.gz
 <!-- Screenshot placeholder: Show terminal with encryption command and success message -->
 
 
-![Encryption](screenshots/Encryption.gif)
+![Encryption](screenshots\Encryption.mp4)
 
 
 ### Decryption Verification
@@ -328,7 +328,7 @@ tar czf - sensitive_folder | ./aesora encrypt /dev/stdin sensitive_folder.tar.gz
 <!-- Screenshot placeholder: Show terminal with decryption command and file integrity confirmation -->
 
 
-![Decryption](screenshots/Decryption.gif)
+![Decryption](screenshots\Decrption.mp4)
 
 ### File Comparison (Before & After)
 
