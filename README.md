@@ -327,12 +327,12 @@ Decrypted file: report.pdf
 #### 1. File Encryption Walkthrough
  **Description:** Demonstrates encrypting a file with Aesora, including the before-and-after encryption output.
 
-<video src="screenshots/Encryption.mp4" controls="controls" autoplay muted loop playsinline></video>
+<video src="screenshots/Encryption.mp4"></video>
 
 #### 2. File Decryption Walkthrough
  **Description:** Demonstrates decrypting an Aesora-encrypted file back to its original contents.
  
-<video src="screenshots/Decryption.mp4" controls="controls" autoplay muted loop playsinline></video>
+<video src="screenshots/Decryption.mp4"></video>
 
 ---
 
