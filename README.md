@@ -322,18 +322,6 @@ Decrypted file: report.pdf
   - Files smaller than 52 bytes fail with: `Encrypted file too small (minimum 52 bytes). File may be corrupted or not an Aesora file.`
   - Files without the expected 8-byte magic value fail with: `Invalid magic header. File is not an Aesora encrypted file.`
 
-### Media Demonstrations
-
-#### 1. File Encryption Walkthrough
- **Description:** Demonstrates encrypting a file with Aesora, including the before-and-after encryption output.
-
-<video src="screenshots/Encryption.mp4"></video>
-
-#### 2. File Decryption Walkthrough
- **Description:** Demonstrates decrypting an Aesora-encrypted file back to its original contents.
- 
-<video src="screenshots/Decryption.mp4"></video>
-
 ---
 
 ## Encrypted File Format
